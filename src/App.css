@@ -1,0 +1,429 @@
+.app {
+  width: 100%;
+  max-width: 520px;
+  background: #0f0617;
+  color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Cabeçalho */
+.header {
+  background: linear-gradient(135deg, #6a00f4, #9b00e8);
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 32px;
+  letter-spacing: 3px;
+  color: #fff;
+}
+
+.brand span {
+  color: #c77dff;
+}
+
+.perfil {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #c77dff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: #0f0617;
+}
+
+/* Navegação */
+.nav {
+  display: flex;
+  gap: 6px;
+  padding: 0.9rem 1rem;
+  background: #160920;
+  border-bottom: 1px solid #2a1040;
+  overflow-x: auto;
+}
+
+.nav-btn {
+  padding: 7px 16px;
+  border-radius: 20px;
+  border: 1px solid #3d1a6e;
+  background: transparent;
+  color: #c9a9f5;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+
+.nav-btn.ativo {
+  background: #6a00f4;
+  color: #fff;
+  border-color: #6a00f4;
+}
+
+.nav-btn:hover:not(.ativo) {
+  background: #2a1040;
+  color: #fff;
+}
+
+/* Conteúdo */
+.content {
+  padding: 1.2rem 1rem;
+}
+
+.section-title {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #c77dff;
+  margin-bottom: 1rem;
+  font-weight: 400;
+}
+
+/* Grid de cards */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: #1c0d2e;
+  border: 1px solid #2a1040;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.card:hover {
+  border-color: #6a00f4;
+  transform: translateY(-2px);
+}
+
+.card-thumb {
+  background: #2a1040;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 42px;
+  position: relative;
+}
+
+.card-badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: #6a00f4;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.card-badge.novo {
+  background: #00c897;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-titulo {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.card-meta {
+  font-size: 11px;
+  color: #9b7fd4;
+  margin-top: 3px;
+}
+
+.card-acoes {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.play-btn {
+  flex: 1;
+  background: #6a00f4;
+  border: none;
+  border-radius: 6px;
+  padding: 7px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.play-btn:hover {
+  background: #8b2cf5;
+}
+
+.save-btn {
+  background: #2a1040;
+  border: 1px solid #3d1a6e;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 14px;
+  color: #c77dff;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.save-btn.salvo {
+  background: #00c897;
+  color: #0f0617;
+  border-color: #00c897;
+}
+
+.save-btn:hover:not(.salvo) {
+  background: #6a00f4;
+  color: #fff;
+}
+
+/* Documentários */
+.lista-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1c0d2e;
+  border: 1px solid #2a1040;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  transition: all 0.15s;
+}
+
+.lista-btn.adicionado {
+  border-color: #00c897;
+}
+
+.lista-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lista-emoji {
+  font-size: 26px;
+}
+
+.lista-titulo {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.lista-meta {
+  font-size: 11px;
+  color: #9b7fd4;
+  margin-top: 2px;
+}
+
+.lista-add {
+  background: #2a1040;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #c77dff;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.lista-add.adicionado {
+  background: #00c897;
+  color: #0f0617;
+}
+
+.lista-add:hover:not(.adicionado) {
+  background: #6a00f4;
+  color: #fff;
+}
+
+/* Minha Lista */
+.minha-lista {
+  margin-top: 1.2rem;
+  background: #1c0d2e;
+  border: 1px solid #2a1040;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.minha-lista-header {
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #c77dff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  border-bottom: 1px solid #2a1040;
+}
+
+.minha-lista-header:hover {
+  background: #2a1040;
+}
+
+.minha-lista-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 14px;
+  border-bottom: 1px solid #2a1040;
+  font-size: 13px;
+}
+
+.minha-lista-item:last-child {
+  border-bottom: none;
+}
+
+.rem-btn {
+  background: #3d1a6e;
+  color: #c77dff;
+  border: none;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rem-btn:hover {
+  background: #6a00f4;
+  color: #fff;
+}
+
+.vazio {
+  text-align: center;
+  padding: 1.5rem;
+  color: #5a3a7e;
+  font-size: 13px;
+}
+
+/* Planos */
+.planos-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.plano {
+  background: #1c0d2e;
+  border: 1px solid #2a1040;
+  border-radius: 10px;
+  padding: 14px;
+  position: relative;
+}
+
+.plano.destaque {
+  border-color: #6a00f4;
+}
+
+.plano-badge {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #6a00f4;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 14px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.plano-nome {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 20px;
+  letter-spacing: 2px;
+  color: #c77dff;
+}
+
+.plano-preco {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin: 4px 0;
+}
+
+.plano-preco span {
+  font-size: 13px;
+  font-weight: 400;
+  color: #9b7fd4;
+}
+
+.plano-features {
+  list-style: none;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.plano-features li {
+  font-size: 12px;
+  color: #c9a9f5;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.plano-features li::before {
+  content: '✓';
+  color: #00c897;
+  font-weight: 700;
+}
+
+.assinar-btn {
+  margin-top: 12px;
+  width: 100%;
+  background: #6a00f4;
+  border: none;
+  border-radius: 8px;
+  padding: 9px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.assinar-btn:hover {
+  background: #8b2cf5;
+}
+
+/* Contador */
+.contador {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 12px;
+  color: #5a3a7e;
+}
